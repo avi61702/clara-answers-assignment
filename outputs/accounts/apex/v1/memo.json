@@ -1,0 +1,36 @@
+{
+  "account_id": "apex",
+  "company_name": "Apex Plumbing",
+  "business_hours": "M-F 8-5 EST",
+  "office_address": "Main St, Smithville",
+  "services_supported": [
+    "plumbing",
+    "hvac"
+  ],
+  "emergency_definition": [
+    "water leak",
+    "no heat"
+  ],
+  "emergency_routing_rules": [
+    {
+      "condition": "is emergency",
+      "action": "call",
+      "target": "cell phone",
+      "order": 1
+    }
+  ],
+  "non_emergency_routing_rules": [
+    {
+      "condition": "not emergency",
+      "action": "take message",
+      "target": "voicemail",
+      "order": 1
+    }
+  ],
+  "call_transfer_rules": "timeout 30s, retry once.",
+  "integration_constraints": "Requires Housecall Pro but do not use yet",
+  "after_hours_flow_summary": "Route emergencies to cell, otherwise voicemail",
+  "office_hours_flow_summary": "Route to front desk",
+  "questions_or_unknowns": [],
+  "notes": "Preliminary demo config"
+}

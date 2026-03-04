@@ -1,0 +1,15 @@
+Agent: Hi there, this is Clara answering for Apex Plumbing and HVAC. How can I help you?
+Caller: Hi, yeah, I'm calling to see about getting a demo of this voice thing? I'm Jim from Apex.
+Agent: Absolutely, Jim. What kind of issues are you currently facing with your phone calls?
+Caller: Well, mostly it's after-hours. We handle plumbing and HVAC. I hate missing calls, but I hate getting woken up for silly stuff.
+Agent: Got it. What would you consider a true emergency that you definitely want to be woken up for?
+Caller: Usually an active water leak, like a burst pipe, or in the winter, if someone has absolutely no heat.
+Agent: Makes sense. How are you routing calls right now after hours?
+Caller: Right now everything goes to a voicemail. But I want the emergency stuff to go straight to my cell phone. Oh, and our regular hours are Monday through Friday, 8 to 5 in the Eastern timezone. During the day, just route it to the front desk.
+Agent: Perfect. So during the day, calls go to the front desk, and after hours, true emergencies go to your cell? Any other rules?
+Caller: Yeah, I guess if I don't answer my cell, it should probably take a message and let them know I'll call them right back. 
+Agent: That sounds very reasonable. Do you have any specific integrations you use, like ServiceTrade or Housecall Pro?
+Caller: We use Housecall Pro, but I don't want the AI doing anything in there yet. Just handle the calls. Our office is on Main Street in Smithville, if that matters.
+Agent: Not a problem, Jim. We can set that up. Are there any other specific needs you have right now?
+Caller: No, that's enough to get started to see if this thing actually works.
+Agent: Fantastic. We'll start building out your preliminary agent. Thanks for your time!

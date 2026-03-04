@@ -1,0 +1,17 @@
+Agent: Welcome to your onboarding call for Clara, Jim! How are things at Apex?
+Caller: Good, good. We're ready to get this dialed in. 
+Agent: Let's start with your business hours. We have Monday through Friday, 8 to 5 Eastern. Is that correct?
+Caller: Yes, but let's make it 8 AM to 4:30 PM. We usually close up shop a little early. 
+Agent: Got it. 8 AM to 4:30 PM EST. And during those hours, calls should route to the front desk?
+Caller: Actually, we just hired a new dispatcher, Sarah. Let's route all daytime calls to her direct line, 555-0199.
+Agent: Understood. Daytime calls to Sarah at 555-0199. Now, for after hours. We had "active water leak" and "no heat in winter" as emergencies.
+Caller: Yes, but we need to add "gas smell" to the emergency list. That's a big one.
+Agent: Added "gas smell". For emergencies, we were routing to your cell phone.
+Caller: Yeah, about that. Let's try to ping the on-call technician first. I'll give you their pager number: 555-0200. If that fails after 45 seconds, then try my cell at 555-0100.
+Agent: Okay, so Emergency Rule 1: Page technician at 555-0200. Rule 2: If no answer after 45 seconds, call Jim's cell at 555-0100. What if neither answers?
+Caller: Make sure you tell the customer that we've received the emergency alert and someone is on their way, and then just hang up. 
+Agent: Excellent. And for non-emergencies after hours?
+Caller: Just take their name, number, and what they need, and tell them Sarah will call them back in the morning.
+Agent: Perfect. One last thing, previously you said no integrations yet. Is that still true?
+Caller: Actually, yeah. We still use Housecall Pro but we aren't ready for Clara to create jobs in there yet. Oh, wait, never schedule an appointment on a Sunday, even if they ask really nicely. Put that in the rules.
+Agent: Documented: Never schedule appointments on Sundays. I think we have everything we need to build Version 2!

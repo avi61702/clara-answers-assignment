@@ -1,0 +1,43 @@
+{
+  "account_id": "apex",
+  "company_name": "Apex Plumbing",
+  "business_hours": "M-F 8-4:30 EST",
+  "office_address": "Main St, Smithville",
+  "services_supported": [
+    "plumbing",
+    "hvac"
+  ],
+  "emergency_definition": [
+    "water leak",
+    "no heat",
+    "gas smell"
+  ],
+  "emergency_routing_rules": [
+    {
+      "condition": "is emergency",
+      "action": "call",
+      "target": "pager 555-0200",
+      "order": 1
+    },
+    {
+      "condition": "pager fails after 45s",
+      "action": "call",
+      "target": "cell 555-0100",
+      "order": 2
+    }
+  ],
+  "non_emergency_routing_rules": [
+    {
+      "condition": "not emergency",
+      "action": "take message",
+      "target": "voicemail",
+      "order": 1
+    }
+  ],
+  "call_transfer_rules": "timeout 45s, retry once.",
+  "integration_constraints": "Never schedule appointments on Sundays. Uses Housecall Pro.",
+  "after_hours_flow_summary": "Page tech, then call cell, otherwise voicemail",
+  "office_hours_flow_summary": "Route to Sarah at 555-0199",
+  "questions_or_unknowns": [],
+  "notes": "Updated via onboarding call"
+}
